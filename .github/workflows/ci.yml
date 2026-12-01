@@ -54,6 +54,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
+    env:
+      MSSQL_SA_PASSWORD: "Academia@2026!"
+
     steps:
       - name: Checkout do código
         uses: actions/checkout@v7
@@ -93,7 +96,7 @@ jobs:
           echo "::error::O SQL Server não ficou pronto a tempo."
           docker compose logs sqlserver
           exit 1
-          
+
       - name: Executar testes de integração
         run: >
           dotnet test tests/Integracao/eAgenda.Testes.Integracao.csproj
