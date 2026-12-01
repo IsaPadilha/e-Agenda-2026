@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("eAgenda.Testes.Unidade")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c857adaf4250250d1984f1dcdaeb843a3c73ee8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+69021e01a0bfb8730eef61234e70d23ad0b77464")]
 [assembly: System.Reflection.AssemblyProductAttribute("eAgenda.Testes.Unidade")]
 [assembly: System.Reflection.AssemblyTitleAttribute("eAgenda.Testes.Unidade")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
